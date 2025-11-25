@@ -1,0 +1,14 @@
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\bin\Debug\net9.0\JasimPowerToolApp.exe
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\bin\Debug\net9.0\JasimPowerToolApp.deps.json
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\bin\Debug\net9.0\JasimPowerToolApp.runtimeconfig.json
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\bin\Debug\net9.0\JasimPowerToolApp.dll
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\bin\Debug\net9.0\JasimPowerToolApp.pdb
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.AssemblyInfoInputs.cache
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.AssemblyInfo.cs
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.csproj.CoreCompileInputs.cache
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.dll
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\refint\JasimPowerToolApp.dll
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.pdb
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\JasimPowerToolApp.genruntimeconfig.cache
+D:\Freelance 2025\OOP\Jasim\JasimPowerToolApp\JasimPowerToolApp\obj\Debug\net9.0\ref\JasimPowerToolApp.dll
